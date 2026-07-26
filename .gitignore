@@ -1,0 +1,43 @@
+# Dependencies and Expo state
+node_modules/
+.expo/
+.expo-shared/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+android/local.properties
+ios/.xcode.env.local
+
+# Build output and caches
+dist/
+build/
+coverage/
+.gradle-local/
+android/.gradle/
+android/build/
+android/app/build/
+ios/build/
+ios/Pods/
+DerivedData/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+*.iml
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Signing material
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+

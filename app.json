@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Tig Mobile",
+    "slug": "tig-mobile",
+    "scheme": "tigmobile",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "ios": {
+      "supportsTablet": false,
+      "buildNumber": "1",
+      "bundleIdentifier": "com.tig.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Tig uses your location so customers can track their worker after a booking is accepted."
+      }
+    },
+    "android": {
+      "versionCode": 1,
+      "package": "com.tig.mobile",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "extra": {
+      "apiBaseUrl": "http://localhost:8080"
+    }
+  }
+}

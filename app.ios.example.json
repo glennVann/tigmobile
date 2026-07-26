@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "extra": {
+      "apiBaseUrl": "http://localhost:5186"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tig.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Tig uses your location so customers can track their worker after a booking is accepted."
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "extra": {
+      "apiBaseUrl": "http://10.0.2.2:8080"
+    },
+    "android": {
+      "package": "com.tig.mobile",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    }
+  }
+}
