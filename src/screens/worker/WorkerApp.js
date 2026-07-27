@@ -185,6 +185,9 @@ export function WorkerApp() {
                 <Text style={styles.meta}>{booking.serviceName}</Text>
                 <Text style={styles.meta}>{formatDateTime(booking.startUtc)} to {formatDateTime(booking.endUtc)}</Text>
                 <Text style={styles.meta}>Status: {booking.status}</Text>
+                {booking.startedAtUtc ? (
+                  <Text style={styles.meta}>Session started: {formatDateTime(booking.startedAtUtc)}</Text>
+                ) : null}
                 {booking.workerLocationUpdatedAt ? (
                   <Text style={styles.meta}>Last location sent: {formatDateTime(booking.workerLocationUpdatedAt)}</Text>
                 ) : null}
